@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Crear Cliente</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        input {
+            padding: 10px;
+            font-size: 16px;
+        }
+        button {
+            padding: 12px;
+            background: #4CAF50;
+            border: none;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Crear Nuevo Cliente</h2>
+
+    <form action="/crear_cliente" method="POST">
+
+        <input type="text" name="nombre" placeholder="Nombre completo" required>
+       
+
+        <input type="text" name="cedula" placeholder="Cédula" required>
+        <input type="email" name="correo" placeholder="Correo" required>
+        <input type="text" name="telefono" placeholder="Teléfono" required>
+        <input type="date" name="fecha_nacimiento" required>
+
+
+        <input type="text" name="direccion" placeholder="Dirección" required>
+        <input type="text" name="ocupacion" placeholder="Ocupación" required>
+        <input type="text" name="estado_civil" placeholder="Estado civil" required>
+
+        <button type="submit">Crear Cliente</button>
+
+    </form>
+
+</body>
+</html>

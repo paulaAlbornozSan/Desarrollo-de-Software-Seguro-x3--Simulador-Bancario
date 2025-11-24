@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/static/style.css">
+    <title>Mover dinero</title>
+</head>
+<body>
+    <h2>Mover dinero — Cuenta {{ producto[2] }}</h2>
+
+    <form method="POST">
+        <input type="number" name="monto" placeholder="Monto" required><br>
+
+        <select name="tipo">
+            <option value="consignar">Consignar</option>
+            <option value="retirar">Retirar</option>
+        </select><br>
+
+        <button type="submit">Aplicar</button>
+    </form>
+
+    <a href="/dashboard">Volver</a>
+</body>
+</html>
+
+

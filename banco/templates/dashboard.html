@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head> 
+    <link rel="stylesheet" href="/static/style.css">
+    <title>Dashboard</title>
+</head>
+
+<body>
+    <h2>Bienvenido, {{ nombre }}</h2>
+
+    <h3>Mis productos bancarios</h3>
+
+    <ul>
+        {% for p in productos %}
+            <li>
+                {{ p[1] }} — {{ p[2] }} — Saldo: ${{ p[3] }}
+                <a href="/transaccion/{{ p.id }}">Mover dinero</a>
+
+            </li>
+        {% endfor %}
+    </ul>
+
+    <a href="/crear_producto">Crear producto bancario</a><br>
+    <a href="/logout">Cerrar sesión</a>
+</body>
+</html>

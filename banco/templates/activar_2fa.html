@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head> 
+    <link rel="stylesheet" href="/static/style.css">
+    <title>Activar 2FA</title>
+</head>
+
+<body>
+    <h2>Activar Autenticación de Dos Factores (2FA)</h2>
+
+    <p>Escanea este código QR con Google Authenticator:</p>
+
+    <img src="data:image/png;base64,{{ qr_code }}" alt="QR Code">
+
+    <p>Luego ingresa el código generado:</p>
+
+    <form method="POST">
+        <label>Código 2FA:</label>
+        <input type="text" name="codigo" required>
+
+        <button type="submit">Activar</button>
+    </form>
+
+    <br>
+    <a href="/dashboard">Volver al panel</a>
+</body>
+</html>

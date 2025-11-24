@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/static/style.css">
+    <title>Crear producto</title>
+</head>
+<body>
+
+<h2>Crear producto bancario</h2>
+
+<form action="/crear_producto" method="POST">
+
+    <label>ID del cliente</label><br>
+    <input type="number" name="cliente_id" placeholder="ID del cliente" required><br><br>
+
+    <label>Tipo de producto</label><br>
+    <select name="tipo">
+        <option value="Ahorros">Cuenta de Ahorros</option>
+        <option value="Corriente">Cuenta Corriente</option>
+        <option value="Tarjeta">Tarjeta de Crédito</option>
+    </select><br><br>
+
+    <input type="text" name="numero_cuenta" placeholder="Número de cuenta o tarjeta"><br><br>
+
+    <input type="number" name="saldo" placeholder="Saldo inicial"><br><br>
+
+    <button type="submit">Crear producto</button>
+</form>
+
+</body>
+</html>
+
+
+
